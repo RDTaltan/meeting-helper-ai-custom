@@ -1,0 +1,9 @@
+.git
+.vscode
+env
+appPackage
+infra
+*.md
+.localConfigs
+.localConfigs.testTool
+AZURE_CREDENTIALS.env

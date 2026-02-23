@@ -1,0 +1,30 @@
+# TeamsFx files
+env/.env.*.user
+env/.env.local
+env/.env.dev
+env/.env.testtool
+.localConfigs
+.localConfigs.testTool
+.notification.localstore.json
+.notification.testtoolstore.json
+appPackage/build
+
+# dependencies
+node_modules/
+
+# misc
+.env
+.deployment
+.DS_Store
+
+# Dev tool directories
+/devTools/
+
+# Secrets & certificates
+src/helper/private.pem
+*.pfx
+*.pem
+
+# Build/deploy artifacts
+deploy.zip
+body.json
